@@ -1,34 +1,170 @@
 {
- "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v8/narr.mp3", "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v8/clips", "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
- "output": "/home/user/vidoes_normais/videos/008-abelhas-mel/video.mp4",
- "lines": [
-  {"text": "Uma abelha produz só 1/12 de colher de chá de mel na vida inteira.", "start": 0, "duration": 4.989},
-  {"text": "Então como existe tanto mel no mundo?", "start": 4.989, "duration": 2.926},
-  {"text": "Uma colmeia pode ter mais de 50 mil abelhas trabalhando juntas.", "start": 7.915, "duration": 4.598},
-  {"text": "As operárias visitam milhares de flores e sugam o néctar com uma língua em forma de canudo.", "start": 12.513, "duration": 5.721},
-  {"text": "Dentro delas, enzimas já começam a transformar esse néctar.", "start": 18.233, "duration": 4.127},
-  {"text": "Na colmeia, elas passam o néctar de boca em boca, e guardam nos favos.", "start": 22.361, "duration": 4.989},
-  {"text": "Depois, batem as asas sem parar pra evaporar a água, até virar mel grosso.", "start": 27.350, "duration": 5.642},
-  {"text": "Pra fazer meio quilo de mel, as abelhas voam uma distância parecida com 2 voltas ao redor da Terra.", "start": 32.993, "duration": 6.609},
-  {"text": "E o mel quase não estraga: arqueólogos já acharam mel com milhares de anos em tumbas no Egito.", "start": 39.602, "duration": 6.426},
-  {"text": "E tudo isso nem é pra gente: é o estoque de comida da colmeia pro inverno.", "start": 46.028, "duration": 4.911},
-  {"text": "Você sabia disso? Comenta aí.", "start": 50.939, "duration": 2.351}
- ],
- "segments": [
-  {"url": "https://videos.pexels.com/video-files/33379613/14211223_1080_1920_60fps.mp4", "start": 0, "end": 4.989},
-  {"url": "https://videos.pexels.com/video-files/8802327/8802327-hd_1080_1920_30fps.mp4", "start": 4.989, "end": 7.915},
-  {"url": "https://videos.pexels.com/video-files/36365690/15423381_1080_1920_30fps.mp4", "start": 7.915, "end": 12.513, "offset": 2},
-  {"url": "https://videos.pexels.com/video-files/33353413/14202619_1080_1920_60fps.mp4", "start": 12.513, "end": 15.5, "offset": 5},
-  {"url": "https://videos.pexels.com/video-files/11682866/11682866-hd_1080_1920_30fps.mp4", "start": 15.5, "end": 18.233},
-  {"url": "https://videos.pexels.com/video-files/33379619/14211299_1080_1920_60fps.mp4", "start": 18.233, "end": 22.361},
-  {"url": "https://videos.pexels.com/video-files/12965676/12965676-hd_1080_1920_30fps.mp4", "start": 22.361, "end": 24.5},
-  {"url": "https://videos.pexels.com/video-files/40436779/17277666_1080_1920_30fps.mp4", "start": 24.5, "end": 27.350},
-  {"url": "https://videos.pexels.com/video-files/8233106/8233106-hd_1080_2048_25fps.mp4", "start": 27.350, "end": 32.993, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/16681540/16681540-hd_1080_1920_30fps.mp4", "start": 32.993, "end": 36.0},
-  {"url": "https://videos.pexels.com/video-files/7601040/7601040-hd_1080_1920_30fps.mp4", "start": 36.0, "end": 39.602},
-  {"url": "https://videos.pexels.com/video-files/19502488/19502488-hd_1080_1920_30fps.mp4", "start": 39.602, "end": 43.0},
-  {"url": "https://videos.pexels.com/video-files/34308474/14534464_1080_1920_30fps.mp4", "start": 43.0, "end": 46.028},
-  {"url": "https://videos.pexels.com/video-files/31130164/13301013_1080_1920_30fps.mp4", "start": 46.028, "end": 50.939, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/36182861/15344911_1080_1920_30fps.mp4", "start": 50.939, "end": 53.290, "offset": 5}
- ]
+  "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v8/narr.mp3",
+  "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v8/clips",
+  "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+  "output": "/home/user/vidoes_normais/videos/008-abelhas-mel/video.mp4",
+  "lines": [
+    {
+      "text": "Uma abelha produz só 1/12 de colher de chá de mel na vida inteira.",
+      "start": 0,
+      "duration": 4.989
+    },
+    {
+      "text": "Então como existe tanto mel no mundo?",
+      "start": 4.989,
+      "duration": 2.926
+    },
+    {
+      "text": "Uma colmeia pode ter mais de 50 mil abelhas trabalhando juntas.",
+      "start": 7.915,
+      "duration": 4.598
+    },
+    {
+      "text": "As operárias visitam milhares de flores e sugam o néctar com uma língua em forma de canudo.",
+      "start": 12.513,
+      "duration": 5.721
+    },
+    {
+      "text": "Dentro delas, enzimas já começam a transformar esse néctar.",
+      "start": 18.233,
+      "duration": 4.127
+    },
+    {
+      "text": "Na colmeia, elas passam o néctar de boca em boca, e guardam nos favos.",
+      "start": 22.361,
+      "duration": 4.989
+    },
+    {
+      "text": "Depois, batem as asas sem parar pra evaporar a água, até virar mel grosso.",
+      "start": 27.35,
+      "duration": 5.642
+    },
+    {
+      "text": "Pra fazer meio quilo de mel, as abelhas voam uma distância parecida com 2 voltas ao redor da Terra.",
+      "start": 32.993,
+      "duration": 6.609
+    },
+    {
+      "text": "E o mel quase não estraga: arqueólogos já acharam mel com milhares de anos em tumbas no Egito.",
+      "start": 39.602,
+      "duration": 6.426
+    },
+    {
+      "text": "E tudo isso nem é pra gente: é o estoque de comida da colmeia pro inverno.",
+      "start": 46.028,
+      "duration": 4.911
+    },
+    {
+      "text": "Você sabia disso? Comenta aí.",
+      "start": 50.939,
+      "duration": 2.351
+    }
+  ],
+  "segments": [
+    {
+      "url": "https://videos.pexels.com/video-files/33379613/14211223_1080_1920_60fps.mp4",
+      "start": 0,
+      "end": 4.989,
+      "clip": "seg00.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/8802327/8802327-hd_1080_1920_30fps.mp4",
+      "start": 4.989,
+      "end": 7.915,
+      "clip": "seg01.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36365690/15423381_1080_1920_30fps.mp4",
+      "start": 7.915,
+      "end": 12.513,
+      "offset": 0,
+      "clip": "seg02.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/33353413/14202619_1080_1920_60fps.mp4",
+      "start": 12.513,
+      "end": 15.5,
+      "offset": 0,
+      "clip": "seg03.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/11682866/11682866-hd_1080_1920_30fps.mp4",
+      "start": 15.5,
+      "end": 18.233,
+      "clip": "seg04.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/33379619/14211299_1080_1920_60fps.mp4",
+      "start": 18.233,
+      "end": 22.361,
+      "clip": "seg05.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/12965676/12965676-hd_1080_1920_30fps.mp4",
+      "start": 22.361,
+      "end": 24.5,
+      "clip": "seg06.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/40436779/17277666_1080_1920_30fps.mp4",
+      "start": 24.5,
+      "end": 27.35,
+      "clip": "seg07.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/8233106/8233106-hd_1080_2048_25fps.mp4",
+      "start": 27.35,
+      "end": 32.993,
+      "offset": 0,
+      "clip": "seg08.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/16681540/16681540-hd_1080_1920_30fps.mp4",
+      "start": 32.993,
+      "end": 36.0,
+      "clip": "seg09.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7601040/7601040-hd_1080_1920_30fps.mp4",
+      "start": 36.0,
+      "end": 39.602,
+      "clip": "seg10.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/19502488/19502488-hd_1080_1920_30fps.mp4",
+      "start": 39.602,
+      "end": 43.0,
+      "clip": "seg11.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/34308474/14534464_1080_1920_30fps.mp4",
+      "start": 43.0,
+      "end": 46.028,
+      "clip": "seg12.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/31130164/13301013_1080_1920_30fps.mp4",
+      "start": 46.028,
+      "end": 50.939,
+      "offset": 0,
+      "clip": "seg13.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36182861/15344911_1080_1920_30fps.mp4",
+      "start": 50.939,
+      "end": 53.29,
+      "offset": 0,
+      "clip": "seg14.mp4"
+    }
+  ]
 }
