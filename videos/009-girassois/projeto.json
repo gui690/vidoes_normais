@@ -1,36 +1,184 @@
 {
- "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v9/narr.mp3", "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v9/clips", "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
- "output": "/home/user/vidoes_normais/videos/009-girassois/video.mp4",
- "lines": [
-  {"text": "Os girassóis realmente seguem o sol? A resposta vai te surpreender.", "start": 0, "duration": 5.068},
-  {"text": "Quando são jovens, sim: eles viram de leste pra oeste, acompanhando o sol durante o dia.", "start": 5.068, "duration": 6.034},
-  {"text": "E à noite, giram de volta pro leste, esperando o sol nascer de novo.", "start": 11.102, "duration": 4.598},
-  {"text": "Isso acontece porque um lado do caule cresce mais rápido que o outro, guiado por um relógio interno.", "start": 15.700, "duration": 5.956},
-  {"text": "Cientistas descobriram que os girassóis que seguem o sol crescem mais.", "start": 21.656, "duration": 4.598},
-  {"text": "Mas quando a flor abre de vez, ela para de girar, e fica virada pro leste pra sempre.", "start": 26.253, "duration": 5.721},
-  {"text": "E tem um motivo esperto: a flor virada pro leste esquenta mais cedo com o sol da manhã.", "start": 31.974, "duration": 5.564},
-  {"text": "E as abelhas adoram flores quentinhas: elas visitam cerca de 5 vezes mais essas flores.", "start": 37.538, "duration": 6.113},
-  {"text": "Mais abelhas significa mais polinização, e mais sementes.", "start": 43.651, "duration": 4.519},
-  {"text": "E aquela flor gigante, na verdade, é formada por mais de 1.000 florzinhas pequenas.", "start": 48.170, "duration": 5.329},
-  {"text": "Você sabia disso? Comenta aí.", "start": 53.499, "duration": 2.429}
- ],
- "segments": [
-  {"url": "https://videos.pexels.com/video-files/8900297/8900297-hd_1080_1920_30fps.mp4", "start": 0, "end": 5.068},
-  {"url": "https://videos.pexels.com/video-files/6911305/6911305-hd_1080_1920_24fps.mp4", "start": 5.068, "end": 8.0},
-  {"url": "https://videos.pexels.com/video-files/39360051/16754650_1080_1920_60fps.mp4", "start": 8.0, "end": 11.102},
-  {"url": "https://videos.pexels.com/video-files/30056318/12892193_1080_1920_30fps.mp4", "start": 11.102, "end": 13.4},
-  {"url": "https://videos.pexels.com/video-files/29119700/12580605_1080_1920_30fps.mp4", "start": 13.4, "end": 15.700, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/31147376/13308572_1080_1920_24fps.mp4", "start": 15.700, "end": 18.5},
-  {"url": "https://videos.pexels.com/video-files/10449364/10449364-hd_1080_1920_30fps.mp4", "start": 18.5, "end": 21.656},
-  {"url": "https://videos.pexels.com/video-files/6509251/6509251-hd_1080_1920_24fps.mp4", "start": 21.656, "end": 26.253, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/11613271/11613271-hd_1080_1920_60fps.mp4", "start": 26.253, "end": 31.974, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/16176908/16176908-hd_1080_1920_30fps.mp4", "start": 31.974, "end": 34.8, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/32443232/13836463_1080_1920_60fps.mp4", "start": 34.8, "end": 37.538},
-  {"url": "https://videos.pexels.com/video-files/14755473/14755473-hd_1080_1920_30fps.mp4", "start": 37.538, "end": 40.5},
-  {"url": "https://videos.pexels.com/video-files/33096874/14107449_1080_1920_30fps.mp4", "start": 40.5, "end": 43.651, "offset": 3},
-  {"url": "https://videos.pexels.com/video-files/33845020/14362716_1080_1920_30fps.mp4", "start": 43.651, "end": 48.170},
-  {"url": "https://videos.pexels.com/video-files/9326744/9326744-hd_968_2048_30fps.mp4", "start": 48.170, "end": 51.0},
-  {"url": "https://videos.pexels.com/video-files/38634488/16409187_1080_1920_30fps.mp4", "start": 51.0, "end": 53.499},
-  {"url": "https://videos.pexels.com/video-files/39367332/16758488_1080_1920_24fps.mp4", "start": 53.499, "end": 55.928, "offset": 2}
- ]
+  "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v9/narr.mp3",
+  "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v9/clips",
+  "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+  "output": "/home/user/vidoes_normais/videos/009-girassois/video.mp4",
+  "lines": [
+    {
+      "text": "Os girassóis realmente seguem o sol? A resposta vai te surpreender.",
+      "start": 0,
+      "duration": 5.068
+    },
+    {
+      "text": "Quando são jovens, sim: eles viram de leste pra oeste, acompanhando o sol durante o dia.",
+      "start": 5.068,
+      "duration": 6.034
+    },
+    {
+      "text": "E à noite, giram de volta pro leste, esperando o sol nascer de novo.",
+      "start": 11.102,
+      "duration": 4.598
+    },
+    {
+      "text": "Isso acontece porque um lado do caule cresce mais rápido que o outro, guiado por um relógio interno.",
+      "start": 15.7,
+      "duration": 5.956
+    },
+    {
+      "text": "Cientistas descobriram que os girassóis que seguem o sol crescem mais.",
+      "start": 21.656,
+      "duration": 4.598
+    },
+    {
+      "text": "Mas quando a flor abre de vez, ela para de girar, e fica virada pro leste pra sempre.",
+      "start": 26.253,
+      "duration": 5.721
+    },
+    {
+      "text": "E tem um motivo esperto: a flor virada pro leste esquenta mais cedo com o sol da manhã.",
+      "start": 31.974,
+      "duration": 5.564
+    },
+    {
+      "text": "E as abelhas adoram flores quentinhas: elas visitam cerca de 5 vezes mais essas flores.",
+      "start": 37.538,
+      "duration": 6.113
+    },
+    {
+      "text": "Mais abelhas significa mais polinização, e mais sementes.",
+      "start": 43.651,
+      "duration": 4.519
+    },
+    {
+      "text": "E aquela flor gigante, na verdade, é formada por mais de 1.000 florzinhas pequenas.",
+      "start": 48.17,
+      "duration": 5.329
+    },
+    {
+      "text": "Você sabia disso? Comenta aí.",
+      "start": 53.499,
+      "duration": 2.429
+    }
+  ],
+  "segments": [
+    {
+      "url": "https://videos.pexels.com/video-files/8900297/8900297-hd_1080_1920_30fps.mp4",
+      "start": 0,
+      "end": 5.068,
+      "clip": "seg00.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/6911305/6911305-hd_1080_1920_24fps.mp4",
+      "start": 5.068,
+      "end": 8.0,
+      "clip": "seg01.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/39360051/16754650_1080_1920_60fps.mp4",
+      "start": 8.0,
+      "end": 11.102,
+      "clip": "seg02.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/30056318/12892193_1080_1920_30fps.mp4",
+      "start": 11.102,
+      "end": 13.4,
+      "clip": "seg03.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/29119700/12580605_1080_1920_30fps.mp4",
+      "start": 13.4,
+      "end": 15.7,
+      "offset": 0,
+      "clip": "seg04.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/31147376/13308572_1080_1920_24fps.mp4",
+      "start": 15.7,
+      "end": 18.5,
+      "clip": "seg05.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/10449364/10449364-hd_1080_1920_30fps.mp4",
+      "start": 18.5,
+      "end": 21.656,
+      "clip": "seg06.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/6509251/6509251-hd_1080_1920_24fps.mp4",
+      "start": 21.656,
+      "end": 26.253,
+      "offset": 0,
+      "clip": "seg07.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/11613271/11613271-hd_1080_1920_60fps.mp4",
+      "start": 26.253,
+      "end": 31.974,
+      "offset": 0,
+      "clip": "seg08.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/16176908/16176908-hd_1080_1920_30fps.mp4",
+      "start": 31.974,
+      "end": 34.8,
+      "offset": 0,
+      "clip": "seg09.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/32443232/13836463_1080_1920_60fps.mp4",
+      "start": 34.8,
+      "end": 37.538,
+      "clip": "seg10.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/14755473/14755473-hd_1080_1920_30fps.mp4",
+      "start": 37.538,
+      "end": 40.5,
+      "clip": "seg11.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/33096874/14107449_1080_1920_30fps.mp4",
+      "start": 40.5,
+      "end": 43.651,
+      "offset": 0,
+      "clip": "seg12.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/33845020/14362716_1080_1920_30fps.mp4",
+      "start": 43.651,
+      "end": 48.17,
+      "clip": "seg13.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/9326744/9326744-hd_968_2048_30fps.mp4",
+      "start": 48.17,
+      "end": 51.0,
+      "clip": "seg14.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/38634488/16409187_1080_1920_30fps.mp4",
+      "start": 51.0,
+      "end": 53.499,
+      "clip": "seg15.mp4",
+      "offset": 0
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/39367332/16758488_1080_1920_24fps.mp4",
+      "start": 53.499,
+      "end": 55.928,
+      "offset": 0,
+      "clip": "seg16.mp4"
+    }
+  ]
 }
