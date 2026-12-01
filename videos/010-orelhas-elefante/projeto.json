@@ -1,0 +1,32 @@
+{
+ "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v10/narr.mp3", "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v10/clips", "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+ "output": "/home/user/vidoes_normais/videos/010-orelhas-elefante/video.mp4",
+ "lines": [
+  {"text": "Por que os elefantes têm orelhas tão gigantes?", "start": 0, "duration": 3.082},
+  {"text": "As orelhas do elefante africano podem passar de 1,5 metro de altura.", "start": 3.082, "duration": 4.519},
+  {"text": "E elas funcionam como um ar-condicionado natural.", "start": 7.602, "duration": 3.239},
+  {"text": "Elas são finas, e cheias de vasos sanguíneos bem perto da pele.", "start": 10.841, "duration": 4.598},
+  {"text": "Quando o elefante abana as orelhas, o vento esfria o sangue que passa por ali.", "start": 15.438, "duration": 4.676},
+  {"text": "Esse sangue mais fresco volta pro corpo e ajuda a baixar a temperatura.", "start": 20.114, "duration": 4.519},
+  {"text": "Por isso o elefante asiático, que vive em florestas mais sombreadas, tem orelhas bem menores.", "start": 24.633, "duration": 5.878},
+  {"text": "E tem mais: quando se sente ameaçado, o elefante abre as orelhas pra parecer ainda maior.", "start": 30.511, "duration": 5.956},
+  {"text": "E eles não ouvem só com as orelhas: conseguem sentir vibrações de outros elefantes pelas patas, a quilômetros de distância.", "start": 36.467, "duration": 7.967},
+  {"text": "Curiosidade extra: a orelha do elefante africano lembra o formato do mapa da África.", "start": 44.434, "duration": 5.642},
+  {"text": "Qual animal você quer ver no próximo vídeo? Comenta aí.", "start": 50.077, "duration": 3.396}
+ ],
+ "segments": [
+  {"url": "https://videos.pexels.com/video-files/39675274/16914748_1080_1920_60fps.mp4", "start": 0, "end": 3.082},
+  {"url": "https://videos.pexels.com/video-files/11760754/11760754-hd_1080_2048_30fps.mp4", "start": 3.082, "end": 7.602, "offset": 5},
+  {"url": "https://videos.pexels.com/video-files/37331929/15811870_1080_1920_30fps.mp4", "start": 7.602, "end": 10.841, "offset": 3},
+  {"url": "https://videos.pexels.com/video-files/11760786/11760786-hd_1080_2048_30fps.mp4", "start": 10.841, "end": 15.438, "offset": 3},
+  {"url": "https://videos.pexels.com/video-files/39328494/16735979_1080_1920_30fps.mp4", "start": 15.438, "end": 20.114, "offset": 5},
+  {"url": "https://videos.pexels.com/video-files/11760785/11760785-hd_1080_2048_30fps.mp4", "start": 20.114, "end": 24.633, "offset": 3},
+  {"url": "https://videos.pexels.com/video-files/35519394/15048344_1080_1920_60fps.mp4", "start": 24.633, "end": 27.6},
+  {"url": "https://videos.pexels.com/video-files/33347398/14199443_1080_1920_30fps.mp4", "start": 27.6, "end": 30.511, "offset": 10},
+  {"url": "https://videos.pexels.com/video-files/11760790/11760790-hd_1080_2048_30fps.mp4", "start": 30.511, "end": 36.467, "offset": 5},
+  {"url": "https://videos.pexels.com/video-files/29826605/12810522_1080_1920_30fps.mp4", "start": 36.467, "end": 40.0},
+  {"url": "https://videos.pexels.com/video-files/34349082/14552576_1080_1920_25fps.mp4", "start": 40.0, "end": 44.434, "offset": 3},
+  {"url": "https://videos.pexels.com/video-files/11760754/11760754-hd_1080_2048_30fps.mp4", "start": 44.434, "end": 50.077, "offset": 25},
+  {"url": "https://videos.pexels.com/video-files/35516995/15047383_1080_1920_30fps.mp4", "start": 50.077, "end": 53.473, "offset": 5}
+ ]
+}
