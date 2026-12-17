@@ -1,0 +1,142 @@
+{
+  "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v12/narr.mp3",
+  "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v12/clips",
+  "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+  "output": "/home/user/vidoes_normais/videos/012-polvo-3-coracoes/video.mp4",
+  "lines": [
+    {
+      "text": "Você sabia que o polvo tem 3 corações?",
+      "start": 0,
+      "duration": 2.847347
+    },
+    {
+      "text": "Dois deles bombeiam o sangue só pras brânquias, onde ele pega oxigênio.",
+      "start": 2.847347,
+      "duration": 4.597551
+    },
+    {
+      "text": "O terceiro manda esse sangue pro resto do corpo.",
+      "start": 7.444898,
+      "duration": 3.160816
+    },
+    {
+      "text": "E o sangue do polvo é azul! Ele usa cobre, no lugar do ferro, pra carregar oxigênio.",
+      "start": 10.605714,
+      "duration": 5.642449
+    },
+    {
+      "text": "Quando o polvo nada, o coração principal simplesmente para de bater.",
+      "start": 16.248163,
+      "duration": 4.675918
+    },
+    {
+      "text": "Por isso ele cansa rápido, e prefere rastejar pelo fundo do mar.",
+      "start": 20.924082,
+      "duration": 4.284082
+    },
+    {
+      "text": "E tem mais: uns 2/3 dos neurônios do polvo ficam nos braços.",
+      "start": 25.208163,
+      "duration": 4.754286
+    },
+    {
+      "text": "Cada braço consegue sentir o gosto das coisas e agir quase sozinho.",
+      "start": 29.962449,
+      "duration": 4.675918
+    },
+    {
+      "text": "Ele ainda muda de cor e de textura em menos de 1 segundo, pra se camuflar.",
+      "start": 34.638367,
+      "duration": 4.754286
+    },
+    {
+      "text": "3 corações, sangue azul e braços que pensam. Parece alienígena, né?",
+      "start": 39.392653,
+      "duration": 5.407347
+    },
+    {
+      "text": "Comenta aí qual animal você quer ver no próximo vídeo.",
+      "start": 44.8,
+      "duration": 3.395918
+    }
+  ],
+  "segments": [
+    {
+      "url": "https://videos.pexels.com/video-files/17836505/17836505-hd_1080_1920_25fps.mp4",
+      "start": 0,
+      "end": 2.847347,
+      "offset": 0,
+      "clip": "seg00.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/31496835/13429005_1920_1080_60fps.mp4",
+      "start": 2.847347,
+      "end": 7.444898,
+      "offset": 0,
+      "clip": "seg01.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/34138211/14474295_1920_1080_60fps.mp4",
+      "start": 7.444898,
+      "end": 10.605714,
+      "offset": 0,
+      "clip": "seg02.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/17836505/17836505-hd_1080_1920_25fps.mp4",
+      "start": 10.605714,
+      "end": 16.248163,
+      "offset": 0,
+      "clip": "seg03.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/34494118/14615373_1920_1080_60fps.mp4",
+      "start": 16.248163,
+      "end": 20.924082,
+      "offset": 0,
+      "clip": "seg04.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/39027976/16607180_1920_1080_60fps.mp4",
+      "start": 20.924082,
+      "end": 25.208163,
+      "offset": 0,
+      "clip": "seg05.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/34253275/14514296_1920_1080_60fps.mp4",
+      "start": 25.208163,
+      "end": 29.962449,
+      "offset": 0,
+      "clip": "seg06.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/33924086/14396093_1920_1080_60fps.mp4",
+      "start": 29.962449,
+      "end": 34.638367,
+      "offset": 0,
+      "clip": "seg07.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/34138210/14474297_1920_1080_60fps.mp4",
+      "start": 34.638367,
+      "end": 39.392653,
+      "offset": 0,
+      "clip": "seg08.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/31444019/13410669_1920_1080_60fps.mp4",
+      "start": 39.392653,
+      "end": 44.8,
+      "offset": 0,
+      "clip": "seg09.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/17836505/17836505-hd_1080_1920_25fps.mp4",
+      "start": 44.8,
+      "end": 48.195918,
+      "offset": 0,
+      "clip": "seg10.mp4"
+    }
+  ]
+}

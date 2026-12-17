@@ -1,0 +1,142 @@
+{
+  "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v11/narr.mp3",
+  "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v11/clips",
+  "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+  "output": "/home/user/vidoes_normais/videos/011-gelo-flutua/video.mp4",
+  "lines": [
+    {
+      "text": "Por que o gelo flutua, se ele é só água congelada?",
+      "start": 0,
+      "duration": 3.317551
+    },
+    {
+      "text": "Quase toda substância fica mais pesada quando vira sólido. A água faz o contrário.",
+      "start": 3.317551,
+      "duration": 5.799184
+    },
+    {
+      "text": "Quando ela congela, as moléculas se organizam em forma de favo, com espaços vazios no meio.",
+      "start": 9.116735,
+      "duration": 5.799184
+    },
+    {
+      "text": "Por isso o gelo ocupa uns 9% a mais de espaço que a água líquida.",
+      "start": 14.915918,
+      "duration": 4.832653
+    },
+    {
+      "text": "Mais espaço com o mesmo peso significa menos densidade. E o que é menos denso, flutua.",
+      "start": 19.748571,
+      "duration": 6.034286
+    },
+    {
+      "text": "É por isso que uma garrafa cheia de água pode estourar no congelador.",
+      "start": 25.782857,
+      "duration": 4.284082
+    },
+    {
+      "text": "E é por isso também que uns 90% de um iceberg ficam escondidos debaixo d'água.",
+      "start": 30.066939,
+      "duration": 5.564082
+    },
+    {
+      "text": "Essa esquisitice salva a vida nos lagos gelados.",
+      "start": 35.63102,
+      "duration": 3.63102
+    },
+    {
+      "text": "O gelo forma uma tampa na superfície, que protege a água lá embaixo do frio.",
+      "start": 39.262041,
+      "duration": 5.146122
+    },
+    {
+      "text": "Assim os peixes continuam nadando, mesmo no inverno mais congelante.",
+      "start": 44.408163,
+      "duration": 4.754286
+    },
+    {
+      "text": "Você sabia disso? Comenta aí qual curiosidade você quer ver amanhã.",
+      "start": 49.162449,
+      "duration": 4.440816
+    }
+  ],
+  "segments": [
+    {
+      "url": "https://videos.pexels.com/video-files/8676982/8676982-hd_1080_1920_30fps.mp4",
+      "start": 0,
+      "end": 3.317551,
+      "offset": 0,
+      "clip": "seg00.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/4667205/4667205-hd_1080_2048_25fps.mp4",
+      "start": 3.317551,
+      "end": 9.116735,
+      "offset": 0,
+      "clip": "seg01.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7127511/7127511-hd_1080_1920_30fps.mp4",
+      "start": 9.116735,
+      "end": 14.915918,
+      "offset": 0,
+      "clip": "seg02.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/6501454/6501454-hd_1080_1920_30fps.mp4",
+      "start": 14.915918,
+      "end": 19.748571,
+      "offset": 0,
+      "clip": "seg03.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/8676987/8676987-hd_1080_1920_30fps.mp4",
+      "start": 19.748571,
+      "end": 25.782857,
+      "offset": 0,
+      "clip": "seg04.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7924507/7924507-hd_1080_1920_24fps.mp4",
+      "start": 25.782857,
+      "end": 30.066939,
+      "offset": 0,
+      "clip": "seg05.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/41071112/17579084_1080_1920_30fps.mp4",
+      "start": 30.066939,
+      "end": 35.63102,
+      "offset": 0,
+      "clip": "seg06.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36274229/15382358_1080_1920_30fps.mp4",
+      "start": 35.63102,
+      "end": 39.262041,
+      "offset": 0,
+      "clip": "seg07.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7127382/7127382-hd_1080_1920_30fps.mp4",
+      "start": 39.262041,
+      "end": 44.408163,
+      "offset": 0,
+      "clip": "seg08.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/35143188/14887759_1080_1920_60fps.mp4",
+      "start": 44.408163,
+      "end": 49.162449,
+      "offset": 0,
+      "clip": "seg09.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/35532642/15053577_1080_1920_30fps.mp4",
+      "start": 49.162449,
+      "end": 53.603265,
+      "offset": 0,
+      "clip": "seg10.mp4"
+    }
+  ]
+}
