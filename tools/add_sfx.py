@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Coloca efeitos sonoros num Short já pronto, sem re-encodar o vídeo.
+
+- "whoosh" em cada corte de cena (início de cada segmento, menos o primeiro)
+- "pop" quando entra uma legenda com número (mesma divisão de make_short.py)
+
+Uso: python3 tools/add_sfx.py videos/NNN-tema/projeto.json [saida.mp4]
+Sem saída, substitui o video.mp4 do projeto.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+
+from make_short import WORDS_PER_CAPTION
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WHOOSH = os.path.join(ROOT, "sfx", "whoosh.wav")
+POP = os.path.join(ROOT, "sfx", "pop.wav")
+WHOOSH_VOL = 0.35   # ~ -14 dB de pico, abaixo da voz
+POP_VOL = 0.45
+WHOOSH_LEAD = 0.25  # o whoosh começa um pouco antes do corte
+
+
+def caption_starts_with_number(lines):
+    times = []
+    for ln in lines:
+        words = ln["text"].split()
+        chunks = [words[i:i + WORDS_PER_CAPTION] for i in range(0, len(words), WORDS_PER_CAPTION)]
+        total = sum(len(" ".join(c)) for c in chunks) or 1
+        t = ln["start"]
+        for c in chunks:
+            text = " ".join(c)
+            if re.search(r"\d", text):
+                times.append(t)
+            t += ln["duration"] * len(text) / total
+    return times
+
+
+def main(spec_path, out=None):
+    spec = json.load(open(spec_path, encoding="utf-8"))
+    video = spec["output"]
+    out = out or video
+    cuts = [max(0.0, s["start"] - WHOOSH_LEAD) for s in spec["segments"][1:]]
+    pops = caption_starts_with_number(spec["lines"])
+
+    inputs, chains, labels = [], [], []
+    for i, t in enumerate(cuts):
+        inputs += ["-i", WHOOSH]
+        ms = int(t * 1000)
+        chains.append(f"[{len(inputs)//2}:a]volume={WHOOSH_VOL},adelay={ms}|{ms}[w{i}]")
+        labels.append(f"[w{i}]")
+    for i, t in enumerate(pops):
+        inputs += ["-i", POP]
+        ms = int(t * 1000)
+        chains.append(f"[{len(inputs)//2}:a]volume={POP_VOL},adelay={ms}|{ms}[p{i}]")
+        labels.append(f"[p{i}]")
+
+    n = len(labels) + 1
+    fc = ";".join(chains + [f"[0:a]{''.join(labels)}amix=inputs={n}:duration=first:normalize=0,alimiter=limit=0.95[a]"])
+    tmp = tempfile.NamedTemporaryFile(suffix=".mp4", dir=os.path.dirname(out), delete=False).name
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", video] + inputs + [
+        "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", tmp]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        os.unlink(tmp)
+        sys.exit(r.stderr[-3000:])
+    os.replace(tmp, out)
+    print(f"{out}: {len(cuts)} whoosh, {len(pops)} pop")
+
+
+if __name__ == "__main__":
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
