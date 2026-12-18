@@ -1,0 +1,142 @@
+{
+  "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v14/narr.mp3",
+  "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v14/clips",
+  "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+  "output": "/home/user/vidoes_normais/videos/014-corcova-camelo/video.mp4",
+  "lines": [
+    {
+      "text": "Você acha que a corcova do camelo guarda água? Ela não guarda!",
+      "start": 0,
+      "duration": 4.205714
+    },
+    {
+      "text": "A corcova é cheia de gordura, e pode passar de 30 quilos.",
+      "start": 4.205714,
+      "duration": 4.519184
+    },
+    {
+      "text": "Quando falta comida, o camelo usa essa gordura como reserva de energia.",
+      "start": 8.724898,
+      "duration": 4.519184
+    },
+    {
+      "text": "Se ele passa muito tempo sem comer, a corcova murcha, e até tomba pro lado.",
+      "start": 13.244082,
+      "duration": 5.250612
+    },
+    {
+      "text": "E juntar a gordura num lugar só ajuda o resto do corpo a perder calor mais fácil.",
+      "start": 18.494694,
+      "duration": 5.067755
+    },
+    {
+      "text": "E a água? O segredo está no sangue: as células vermelhas do camelo são ovais, e aguentam inchar muito sem estourar.",
+      "start": 23.562449,
+      "duration": 7.810612
+    },
+    {
+      "text": "Por isso ele consegue beber mais de 100 litros de água em uns 15 minutos.",
+      "start": 31.373061,
+      "duration": 4.989388
+    },
+    {
+      "text": "Ele também perde pouquíssima água: o nariz recupera a umidade de cada respiração.",
+      "start": 36.362449,
+      "duration": 5.32898
+    },
+    {
+      "text": "E ainda fecha as narinas, e tem 3 pálpebras, pra se proteger da areia.",
+      "start": 41.691429,
+      "duration": 4.832653
+    },
+    {
+      "text": "Ah, e o dromedário tem 1 corcova. O camelo bactriano tem 2.",
+      "start": 46.524082,
+      "duration": 4.754285
+    },
+    {
+      "text": "Qual animal você quer ver no próximo vídeo? Comenta aí.",
+      "start": 51.278367,
+      "duration": 3.239184
+    }
+  ],
+  "segments": [
+    {
+      "url": "https://videos.pexels.com/video-files/35664968/15114105_1080_1920_30fps.mp4",
+      "start": 0,
+      "end": 4.205714,
+      "offset": 0,
+      "clip": "seg00.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/18752156/18752156-hd_1080_1920_60fps.mp4",
+      "start": 4.205714,
+      "end": 8.724898,
+      "offset": 0,
+      "clip": "seg01.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/11516796/11516796-hd_1080_1920_60fps.mp4",
+      "start": 8.724898,
+      "end": 13.244082,
+      "offset": 0,
+      "clip": "seg02.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/14862729/14862729-hd_1080_1920_30fps.mp4",
+      "start": 13.244082,
+      "end": 18.494694,
+      "offset": 0,
+      "clip": "seg03.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36204315/15352702_1080_1920_30fps.mp4",
+      "start": 18.494694,
+      "end": 23.562449,
+      "offset": 0,
+      "clip": "seg04.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36508833/15480848_1080_1920_100fps.mp4",
+      "start": 23.562449,
+      "end": 31.373061,
+      "offset": 0,
+      "clip": "seg05.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36811624/15598715_1080_1920_60fps.mp4",
+      "start": 31.373061,
+      "end": 36.362449,
+      "offset": 0,
+      "clip": "seg06.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/30744018/13151226_1080_1920_60fps.mp4",
+      "start": 36.362449,
+      "end": 41.691429,
+      "offset": 0,
+      "clip": "seg07.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/10666343/10666343-hd_1080_1920_30fps.mp4",
+      "start": 41.691429,
+      "end": 46.524082,
+      "offset": 0,
+      "clip": "seg08.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/36619755/15525842_1080_1920_60fps.mp4",
+      "start": 46.524082,
+      "end": 51.278367,
+      "offset": 0,
+      "clip": "seg09.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/37443591/15858513_1080_1920_30fps.mp4",
+      "start": 51.278367,
+      "end": 54.517551,
+      "offset": 0,
+      "clip": "seg10.mp4"
+    }
+  ]
+}

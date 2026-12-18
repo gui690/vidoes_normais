@@ -1,0 +1,142 @@
+{
+  "narration": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v13/narr.mp3",
+  "clips_dir": "/tmp/claude-0/-home-user-vidoes-normais/dfc27f55-2316-5cb1-89c0-029050fb0301/scratchpad/v13/clips",
+  "music": "/home/user/vidoes_normais/musica/fundo01.mp3",
+  "output": "/home/user/vidoes_normais/videos/013-pipoca/video.mp4",
+  "lines": [
+    {
+      "text": "Por que o milho de pipoca estoura, e o milho comum não?",
+      "start": 0,
+      "duration": 3.552653
+    },
+    {
+      "text": "Dentro de cada grão tem uma gotinha de água, presa no meio do amido.",
+      "start": 3.552653,
+      "duration": 4.597551
+    },
+    {
+      "text": "E a casca da pipoca é dura e quase impermeável, como uma panela de pressão em miniatura.",
+      "start": 8.150204,
+      "duration": 5.642449
+    },
+    {
+      "text": "Quando esquenta, essa água vira vapor, e a pressão lá dentro sobe sem parar.",
+      "start": 13.792653,
+      "duration": 5.32898
+    },
+    {
+      "text": "Perto dos 180 graus, a casca não aguenta mais, e explode.",
+      "start": 19.121633,
+      "duration": 4.989387
+    },
+    {
+      "text": "Na mesma hora, o amido amolecido se expande e vira aquela espuma branca, que esfria e endurece.",
+      "start": 24.11102,
+      "duration": 6.426123
+    },
+    {
+      "text": "A pipoca pode ficar até 40 vezes maior que o grão.",
+      "start": 30.537143,
+      "duration": 3.970612
+    },
+    {
+      "text": "Já o milho comum tem a casca mais porosa. O vapor escapa devagar, e nada estoura.",
+      "start": 34.507755,
+      "duration": 5.955918
+    },
+    {
+      "text": "E aqueles grãos que sobram no fundo da panela? Geralmente estão secos demais, ou com a casca rachada.",
+      "start": 40.463673,
+      "duration": 6.347756
+    },
+    {
+      "text": "E os povos das Américas já comiam pipoca há milhares de anos.",
+      "start": 46.811429,
+      "duration": 4.284081
+    },
+    {
+      "text": "Você prefere doce ou salgada? Comenta aí.",
+      "start": 51.09551,
+      "duration": 3.239184
+    }
+  ],
+  "segments": [
+    {
+      "url": "https://videos.pexels.com/video-files/7438480/7438480-hd_1080_1872_30fps.mp4",
+      "start": 0,
+      "end": 3.552653,
+      "offset": 0,
+      "clip": "seg00.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/6148577/6148577-hd_1080_1920_30fps.mp4",
+      "start": 3.552653,
+      "end": 8.150204,
+      "offset": 0,
+      "clip": "seg01.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/38664585/16423311_1080_1920_60fps.mp4",
+      "start": 8.150204,
+      "end": 13.792653,
+      "offset": 0,
+      "clip": "seg02.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7438480/7438480-hd_1080_1872_30fps.mp4",
+      "start": 13.792653,
+      "end": 19.121633,
+      "offset": 0,
+      "clip": "seg03.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7438480/7438480-hd_1080_1872_30fps.mp4",
+      "start": 19.121633,
+      "end": 24.11102,
+      "offset": 0,
+      "clip": "seg04.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7677686/7677686-hd_1080_1920_25fps.mp4",
+      "start": 24.11102,
+      "end": 30.537143,
+      "offset": 0,
+      "clip": "seg05.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/5683874/5683874-hd_1080_1920_25fps.mp4",
+      "start": 30.537143,
+      "end": 34.507755,
+      "offset": 0,
+      "clip": "seg06.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/29210902/12610785_1080_1920_60fps.mp4",
+      "start": 34.507755,
+      "end": 40.463673,
+      "offset": 0,
+      "clip": "seg07.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/7677668/7677668-hd_1080_1920_25fps.mp4",
+      "start": 40.463673,
+      "end": 46.811429,
+      "offset": 0,
+      "clip": "seg08.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/40773243/17414421_1080_1920_25fps.mp4",
+      "start": 46.811429,
+      "end": 51.09551,
+      "offset": 0,
+      "clip": "seg09.mp4"
+    },
+    {
+      "url": "https://videos.pexels.com/video-files/8799168/8799168-hd_1080_1920_24fps.mp4",
+      "start": 51.09551,
+      "end": 54.334694,
+      "offset": 0,
+      "clip": "seg10.mp4"
+    }
+  ]
+}
