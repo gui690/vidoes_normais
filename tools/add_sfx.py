@@ -4,8 +4,9 @@
 - "whoosh" em cada corte de cena (início de cada segmento, menos o primeiro)
 - "pop" quando entra uma legenda com número (mesma divisão de make_short.py)
 
-Uso: python3 tools/add_sfx.py videos/NNN-tema/projeto.json [saida.mp4]
-Sem saída, substitui o video.mp4 do projeto.
+Uso: python3 tools/add_sfx.py videos/NNN-tema/projeto.json [saida.mp4] [--corte NOME]
+Sem saída, substitui o video.mp4 do projeto. NOME é um .wav da pasta sfx/
+(sem extensão) para os cortes, ou "nenhum" para só os pops.
 """
 import json
 import os
@@ -17,7 +18,7 @@ import tempfile
 from make_short import WORDS_PER_CAPTION
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WHOOSH = os.path.join(ROOT, "sfx", "whoosh.wav")
+WHOOSH_PADRAO = "whoosh_curto"
 POP = os.path.join(ROOT, "sfx", "pop.wav")
 WHOOSH_VOL = 0.35   # ~ -14 dB de pico, abaixo da voz
 POP_VOL = 0.45
@@ -39,16 +40,17 @@ def caption_starts_with_number(lines):
     return times
 
 
-def main(spec_path, out=None):
+def main(spec_path, out=None, corte=WHOOSH_PADRAO):
     spec = json.load(open(spec_path, encoding="utf-8"))
     video = spec["output"]
     out = out or video
-    cuts = [max(0.0, s["start"] - WHOOSH_LEAD) for s in spec["segments"][1:]]
+    cuts = [] if corte == "nenhum" else [max(0.0, s["start"] - WHOOSH_LEAD) for s in spec["segments"][1:]]
+    whoosh = os.path.join(ROOT, "sfx", corte + ".wav")
     pops = caption_starts_with_number(spec["lines"])
 
     inputs, chains, labels = [], [], []
     for i, t in enumerate(cuts):
-        inputs += ["-i", WHOOSH]
+        inputs += ["-i", whoosh]
         ms = int(t * 1000)
         chains.append(f"[{len(inputs)//2}:a]volume={WHOOSH_VOL},adelay={ms}|{ms}[w{i}]")
         labels.append(f"[w{i}]")
@@ -74,4 +76,10 @@ def main(spec_path, out=None):
 
 if __name__ == "__main__":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    args = sys.argv[1:]
+    corte = WHOOSH_PADRAO
+    if "--corte" in args:
+        i = args.index("--corte")
+        corte = args[i + 1]
+        del args[i:i + 2]
+    main(args[0], args[1] if len(args) > 1 else None, corte)
