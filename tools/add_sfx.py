@@ -18,7 +18,7 @@ import tempfile
 from make_short import WORDS_PER_CAPTION
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WHOOSH_PADRAO = "whoosh_curto"
+WHOOSH_PADRAO = "corda"  # escolhido pelo dono do canal
 POP = os.path.join(ROOT, "sfx", "pop.wav")
 WHOOSH_VOL = 0.35   # ~ -14 dB de pico, abaixo da voz
 POP_VOL = 0.45
@@ -43,6 +43,8 @@ def caption_starts_with_number(lines):
 def main(spec_path, out=None, corte=WHOOSH_PADRAO):
     spec = json.load(open(spec_path, encoding="utf-8"))
     video = spec["output"]
+    if not out and spec.get("sfx"):
+        sys.exit(f"{video} já tem efeitos ({spec['sfx']}); refaça o vídeo com make_short.py e apague a chave \"sfx\" do projeto antes de aplicar de novo")
     out = out or video
     cuts = [] if corte == "nenhum" else [max(0.0, s["start"] - WHOOSH_LEAD) for s in spec["segments"][1:]]
     whoosh = os.path.join(ROOT, "sfx", corte + ".wav")
@@ -71,6 +73,10 @@ def main(spec_path, out=None, corte=WHOOSH_PADRAO):
         os.unlink(tmp)
         sys.exit(r.stderr[-3000:])
     os.replace(tmp, out)
+    if out == video:
+        spec["sfx"] = corte
+        with open(spec_path, "w", encoding="utf-8") as f:
+            json.dump(spec, f, ensure_ascii=False, indent=2)
     print(f"{out}: {len(cuts)} whoosh, {len(pops)} pop")
 
 
